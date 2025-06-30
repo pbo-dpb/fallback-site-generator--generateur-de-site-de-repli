@@ -15,7 +15,7 @@ This project allows for the rapid and automated deployment of a static site. Ser
 
 ## Core concept
 
-All public content on the OPBO website is stored in an S3 bucket in a JSON serialized form. The generator reads all of these files to generate a static website, consisting of a series of HTML files stored in an output S3 bucket.
+All public content on the OPBO website is stored in an S3 bucket as serialized objects. The generator reads all of these files to generate a static website, consisting of a series of HTML files stored in an output S3 bucket, that can be accessed publicly through CloudFront or directly through the S3 bucket.
 
 ```mermaid
   graph LR;
@@ -38,7 +38,7 @@ Ce projet permet le déploiement rapide et automatisé d'un site statique. Il se
 
 ## Concept de base
 
-Tout le contenu public du site web de l'OPBO est stocké dans un seau (bucket) S3 sous une forme sérialisée en JSON. Le générateur lit tous ces fichiers pour générer un site web statique, composé d'une série de fichiers HTML enregistrés dans un autre sceau S3 de sortie.
+Tout le contenu public du site web de l'OPBO est stocké dans un seau (bucket) S3 sous une forme sérialisée en JSON. Le générateur lit tous ces fichiers pour générer un site web statique, composé d'une série de fichiers HTML enregistrés dans un autre sceau S3 de sortie. Ces fichiers peuvent être accessibles publiquement via CloudFront ou directement via le sceau S3.
 
 ```mermaid
   graph LR;
