@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="{{ language }}">
     <head>
-            <meta charset="UTF-8" />
-              <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
-            <title>{% if title is defined %} {{ title }} - {{ strings.title }}{% else %}OPBO-BDPB{%endif%}</title>
+        <meta charset="UTF-8" />
+            <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+        <title>{% if title is defined %} {{ title }} - {{ strings.title }}{% else %}OPBO-BDPB{%endif%}</title>
         {% block meta %}
         {% endblock %}
     </head>
@@ -15,11 +15,10 @@
         {% block footer %}
         <footer id="footer"  class="container px-4 mx-auto text-xs text-gray-700">
             {% if language == 'fr' %}
-                © Bureau du directeur parlementaire du budget, Ottawa, Canada
+                © Bureau de la directrice parlementaire du budget, Ottawa, Canada
             {% else %}
                 © Office of the Parliamentary Budget Officer, Ottawa, Canada
             {% endif %}
-            
         </footer>
         {% endblock %}
     </body>
