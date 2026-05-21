@@ -147,7 +147,7 @@ class GeneratePublications  extends OpboAbstractGenerator
         parent::run();
 
         $staticGenerator = $this;
-        return $publications = collect(["RP", "LEG", "ADM", "LIBARC"])->mapWithKeys(function ($type) use ($staticGenerator) {
+        return $publications = collect(["ADM", "ES", "LEG", "LIBARC", "NT", "OA", "RP"])->mapWithKeys(function ($type) use ($staticGenerator) {
             return [$type => $this->generatePublicationPages($type)];
         })->pipe(
             function ($years) use ($staticGenerator) {

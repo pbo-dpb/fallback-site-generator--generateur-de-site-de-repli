@@ -28,39 +28,62 @@ return [
         "en" => "Publications",
         "fr" => "Publications",
     ],
-    "RP" => [
-        "en" => "Report",
-        "fr" => "Rapport"
+    "ADM" => [
+        "en" => "Administrative Report",
+        "fr" => "Rapport administratif"
+    ],
+    "ES" => [
+        "en" => "Cost Estimate",
+        "fr" => "Estimation"
     ],
     "LEG" => [
         "en" => "Legislative Costing Note",
         "fr" => "Note sur l'évaluation du coût d'une mesure législative"
     ],
-    "ADM" => [
-        "en" => "Administrative Report",
-        "fr" => "Rapport administratif"
-    ],
     "LIBARC" => [
         "en" => "Archived Document",
         "fr" => "Document archivé"
     ],
-    "RP_plural" => [
-        "en" => "Reports",
-        "fr" => "Rapports"
+    "NT" => [
+        "en" => "Note",
+        "fr" => "Note"
     ],
-    "LEG_plural" => [
-        "en" => "Legislative Costing Notes",
-        "fr" => "Notes sur l'évaluation du coût d'une mesure législative"
+    "OA" => [
+        "en" => "Other Release",
+        "fr" => "Autre publication"
+    ],
+    "RP" => [
+        "en" => "Report",
+        "fr" => "Rapport"
     ],
     "ADM_plural" => [
         "en" => "Administrative Reports",
         "fr" => "Rapports administratifs"
     ],
+    "ES_plural" => [
+        "en" => "Cost Estimates",
+        "fr" => "Estimations"
+    ],
+    "LEG_plural" => [
+        "en" => "Legislative Costing Notes",
+        "fr" => "Notes sur l'évaluation du coût d'une mesure législative"
+    ],
     "LIBARC_plural" => [
         "en" => "Archived Documents",
         "fr" => "Documents archivés"
     ],
-
+    "NT_plural" => [
+        "en" => "Notes",
+        "fr" => "Notes"
+    ],
+    "OA_plural" => [
+        "en" => "Other Releases",
+        "fr" => "Autres publications"
+    ],
+    "RP_plural" => [
+        "en" => "Reports",
+        "fr" => "Rapports"
+    ],
     "irs_request_status_pending" => [
         "en" => "Pending",
         "fr" => "En attente"
